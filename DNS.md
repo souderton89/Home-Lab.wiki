@@ -94,5 +94,5 @@ nslookup
 > _ldap._tcp.hamed.local
 
 
-
+uncheck IPV6!!!
 
