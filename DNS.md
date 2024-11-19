@@ -65,3 +65,24 @@ nano /var/named/Hamed.local.dns.new **add** $TTL 3600 ; 1 hour
 
 
 
+
+
+Open Server Manager on your Windows Domain Controller.
+
+Navigate to Tools → DNS to open the DNS Manager.
+
+Modify the Forwarders:
+
+In DNS Manager, right-click on the DNS server (e.g., DC-01) and select Properties.
+Go to the Forwarders tab.
+Click Edit and add the IP address of your Linux DNS server.
+Click OK to save the settings.
+Modify the Preferred DNS Server:
+
+Open Control Panel → Network and Sharing Center → Change Adapter Settings.
+Right-click on the network adapter and select Properties.
+Select Internet Protocol Version 4 (TCP/IPv4) → Properties.
+Change the Preferred DNS server to the IP of your Linux DNS server.
+
+
+
