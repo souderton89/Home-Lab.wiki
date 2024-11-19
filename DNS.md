@@ -87,4 +87,12 @@ Select Internet Protocol Version 4 (TCP/IPv4) → Properties.
 Change the Preferred DNS server to the IP of your Linux DNS server.
 
 
+**Run on AD**
+nslookup
+> server 10.0.5.22
+> set type=SRV
+> _ldap._tcp.hamed.local
+
+
+
 
