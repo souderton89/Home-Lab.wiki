@@ -6,6 +6,6 @@ nano /etc/fstab
 //fs01-hamed/sales /root/windows_share cifs username=hamed-adm,password=XXXX,uid=1000,gid=1000
 ![image](https://github.com/user-attachments/assets/4ae5c31c-2d6d-49cd-8cf9-23ec5dad964e)
 
-mount -a
-1
+**mount -a**
+
 systemctl daemon-reload
