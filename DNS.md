@@ -33,6 +33,27 @@ cp 5.0.10.in-addr.arpa 5.0.10.in-addr.arpa.dns /var/named/
 
 
 
+**nano /etc/named.conf**
+
+
+zone "Hamed.local" {
+    type master;
+    file "/var/named/Hamed.local.dns";  # Adjust path if different
+};
+
+
+**nano /etc/named.conf** 
+
+
+
+zone "5.0.10.in-addr.arpa" {
+    type master;
+    file "/var/named/5.0.10.in-addr.arpa.dns";  # Adjust path if different
+};
+
+
+
+
 
 
 
