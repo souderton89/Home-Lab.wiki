@@ -54,6 +54,8 @@ sudo chown named:named /var/named/5.0.10.in-addr.arpa.dns
 sudo chmod 640 /var/named/Hamed.local.dns
 sudo chmod 640 /var/named/5.0.10.in-addr.arpa.dns
 
+nano /var/named/Hamed.local.dns **add** $TTL 3600 ; 1 hour
+![image](https://github.com/user-attachments/assets/26ae7527-60a6-4a8f-b8f0-358ea2071748)
 
 
 
