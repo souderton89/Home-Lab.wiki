@@ -59,7 +59,7 @@ zone "5.0.10.in-addr.arpa" {
 
 sudo chown named:named /var/named/Hamed.local.dns.new
 sudo chown named:named /var/named/5.0.10.in-addr.arpa.dns
-sudo chmod 640 /var/named/Hamed.local.dns
+sudo chmod 640 /var/named/Hamed.local.dns.new
 sudo chmod 640 /var/named/5.0.10.in-addr.arpa.dns
 
 nano /var/named/Hamed.local.dns.new **add** $TTL 3600 ; 1 hour
