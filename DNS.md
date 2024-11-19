@@ -40,11 +40,7 @@ zone "Hamed.local" {
     type master;
     file "/var/named/Hamed.local.dns";  # Adjust path if different
 };
-
-
-**nano /etc/named.conf** 
-
-
+ 
 
 zone "5.0.10.in-addr.arpa" {
     type master;
