@@ -12,3 +12,16 @@ nano /etc/fstab
 
 systemctl daemon-reload
 
+**Exports Dns Zones**
+
+
+dnscmd /ZoneExport Hamed.local Hamed.local.dns
+
+dnscmd /ZoneExport 5.0.10.in-addr.arpa 5.0.10.in-addr.arpa.dns
+
+
+
+
+
+
+
