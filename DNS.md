@@ -96,3 +96,13 @@ nslookup
 
 uncheck IPV6!!!
 
+![image](https://github.com/user-attachments/assets/9904dd7f-d348-4f65-818b-8a0995c7bc73)
+
+![image](https://github.com/user-attachments/assets/5525a3aa-dcf1-4bd8-b998-90f131eaa91e)
+
+![image](https://github.com/user-attachments/assets/7f78307c-b6d5-433b-9d17-ad611c38cde4)
+
+![image](https://github.com/user-attachments/assets/e914efa2-f84b-40ef-ada8-76b7b559a5f0)
+
+![image](https://github.com/user-attachments/assets/80bd36d5-9f92-4b25-a3c3-8f420d30d65f)
+
