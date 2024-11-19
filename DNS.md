@@ -36,6 +36,12 @@ cp 5.0.10.in-addr.arpa 5.0.10.in-addr.arpa.dns /var/named/
 **nano /etc/named.conf**
 
 
+options {
+    listen-on port 53 { 127.0.0.1; 10.0.5.22; };
+![image](https://github.com/user-attachments/assets/c3cdc871-c129-43d2-ac9a-7410a01e8698)
+
+
+
 zone "Hamed.local" {
     type master;
     file "/var/named/Hamed.local.dns.new";  # Adjust path if different
