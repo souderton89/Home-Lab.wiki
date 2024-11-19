@@ -40,6 +40,8 @@ options {
     listen-on port 53 { 127.0.0.1; 10.0.5.22; };
 ![image](https://github.com/user-attachments/assets/c3cdc871-c129-43d2-ac9a-7410a01e8698)
 
+**query any**
+![image](https://github.com/user-attachments/assets/8221a5cf-1fbd-4525-80a5-5d4ae476f539)
 
 
 zone "Hamed.local" {
