@@ -49,6 +49,10 @@ zone "5.0.10.in-addr.arpa" {
 
 
 
+sudo chown named:named /var/named/Hamed.local.dns
+sudo chown named:named /var/named/5.0.10.in-addr.arpa.dns
+sudo chmod 640 /var/named/Hamed.local.dns
+sudo chmod 640 /var/named/5.0.10.in-addr.arpa.dns
 
 
 
