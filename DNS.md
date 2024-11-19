@@ -7,4 +7,5 @@ nano /etc/fstab
 ![image](https://github.com/user-attachments/assets/4ae5c31c-2d6d-49cd-8cf9-23ec5dad964e)
 
 mount -a
+1
 systemctl daemon-reload
