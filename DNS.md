@@ -1,0 +1,7 @@
+Add Hamed-adm to sales share file.
+Blog01-Hamed run sudo -i
+dnf install cifs-utils
+mkdir windows_share 
+nano /etc/fstab 
+//fs01-hamed/sales /root/windows_share cifs username=hamed-adm,password=XXXX,uid=1000,gid=1000
+![image](https://github.com/user-attachments/assets/4ae5c31c-2d6d-49cd-8cf9-23ec5dad964e)
