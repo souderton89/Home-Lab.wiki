@@ -25,6 +25,12 @@ files are located in
 
 move both files to: FS01-Hamed
 
+**On blog01-hamed**
+sudo dnf install bind bind-utils
+
+cp Hamed.local Hamed.local.dns /var/named/
+cp 5.0.10.in-addr.arpa 5.0.10.in-addr.arpa.dns /var/named/ 
+
 
 
 
