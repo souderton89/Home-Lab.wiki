@@ -107,3 +107,7 @@ uncheck IPV6!!!
 ![image](https://github.com/user-attachments/assets/80bd36d5-9f92-4b25-a3c3-8f420d30d65f)
 
 ![image](https://github.com/user-attachments/assets/036705b7-c099-44e9-b229-9e8c73f174f2)
+
+**Make sure named is enabled**
+sudo systemctl enable named
+
