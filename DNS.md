@@ -19,6 +19,11 @@ dnscmd /ZoneExport Hamed.local Hamed.local.dns
 
 dnscmd /ZoneExport 5.0.10.in-addr.arpa 5.0.10.in-addr.arpa.dns
 
+move both files to:
+
+![image](https://github.com/user-attachments/assets/5bd946af-6e75-4755-92a2-6237dee34c73)
+
+
 
 
 
