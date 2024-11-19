@@ -15,7 +15,7 @@ systemctl daemon-reload
 **Exports Dns Zones**
 
 
-dnscmd /ZoneExport Hamed.local Hamed.local.dns
+dnscmd /ZoneExport Hamed.local Hamed.local.dns.new
 
 dnscmd /ZoneExport 5.0.10.in-addr.arpa 5.0.10.in-addr.arpa.dns
 
@@ -28,7 +28,7 @@ move both files to: FS01-Hamed
 **On blog01-hamed**
 sudo dnf install bind bind-utils
 
-cp Hamed.local Hamed.local.dns /var/named/
+cp Hamed.local Hamed.local.dns.new /var/named/
 cp 5.0.10.in-addr.arpa 5.0.10.in-addr.arpa.dns /var/named/ 
 
 
@@ -38,7 +38,7 @@ cp 5.0.10.in-addr.arpa 5.0.10.in-addr.arpa.dns /var/named/
 
 zone "Hamed.local" {
     type master;
-    file "/var/named/Hamed.local.dns";  # Adjust path if different
+    file "/var/named/Hamed.local.dns.new";  # Adjust path if different
 };
  
 
@@ -49,12 +49,12 @@ zone "5.0.10.in-addr.arpa" {
 
 
 
-sudo chown named:named /var/named/Hamed.local.dns
+sudo chown named:named /var/named/Hamed.local.dns.new
 sudo chown named:named /var/named/5.0.10.in-addr.arpa.dns
 sudo chmod 640 /var/named/Hamed.local.dns
 sudo chmod 640 /var/named/5.0.10.in-addr.arpa.dns
 
-nano /var/named/Hamed.local.dns **add** $TTL 3600 ; 1 hour
+nano /var/named/Hamed.local.dns.new **add** $TTL 3600 ; 1 hour
 ![image](https://github.com/user-attachments/assets/26ae7527-60a6-4a8f-b8f0-358ea2071748)
 
 
