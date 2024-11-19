@@ -1,3 +1,5 @@
+steps to share FS01-username
+
 Add Hamed-adm to sales share file.
 Blog01-Hamed run sudo -i
 dnf install cifs-utils
@@ -9,3 +11,4 @@ nano /etc/fstab
 **mount -a**
 
 systemctl daemon-reload
+
