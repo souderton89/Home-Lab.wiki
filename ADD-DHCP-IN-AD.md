@@ -22,6 +22,17 @@ cat /var/log/messages | grep WKS
 
 ![image](https://github.com/user-attachments/assets/f9f6045e-f435-432f-bb62-95fee8e30c7b)
 
+**Example of config**
+
+subnet 192.168.1.0 netmask 255.255.255.0 {
+    range 192.168.1.100 192.168.1.200;
+    option routers 192.168.1.1;
+    option subnet-mask 255.255.255.0;
+    option domain-name-servers 8.8.8.8, 8.8.4.4;
+    option domain-name "example.com";
+    default-lease-time 600;
+    max-lease-time 7200;
+}
 
 
 
