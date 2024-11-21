@@ -68,6 +68,7 @@ nano /var/named/Hamed.local.dns.new **add** $TTL 3600 ; 1 hour
 ![image](https://github.com/user-attachments/assets/26ae7527-60a6-4a8f-b8f0-358ea2071748)
 
 
+![image](https://github.com/user-attachments/assets/1ac199b5-f43a-4f92-b990-ebb1441d5ba0)
 
 
 
