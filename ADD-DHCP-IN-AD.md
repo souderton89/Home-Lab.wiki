@@ -35,7 +35,9 @@ subnet 192.168.1.0 netmask 255.255.255.0 {
 }
 
 
-
+**firewall-cmd --add-service=dhcp --permanent **
+**firewall-cmd --reload **
+**firewall-cmd --list-all **
 
 
 
