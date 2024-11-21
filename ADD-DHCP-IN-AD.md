@@ -39,6 +39,8 @@ subnet 192.168.1.0 netmask 255.255.255.0 {
 **firewall-cmd --reload **
 **firewall-cmd --list-all **
 
+![image](https://github.com/user-attachments/assets/b5c56645-ac2b-4296-bb7b-d91a3db55591)
+**Make sure to enable and start dhcpd**
 
 
 
