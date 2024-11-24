@@ -40,7 +40,9 @@ sudo setenforce 1
 
 ls -ld /var/www/html
 
-sudo chown -R Hamed:www-data /var/www/html         1. replace: www-data with name showned above 
+sudo chown -R Hamed:www-data /var/www/html         1. replace: www-data with name showned above    example: 
+![image](https://github.com/user-attachments/assets/32c7a579-9995-4621-a169-72fed7c91c7e)
+
 
 sudo chmod -R 775 /var/www/html
 
