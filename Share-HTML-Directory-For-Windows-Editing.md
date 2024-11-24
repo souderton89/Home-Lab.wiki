@@ -22,3 +22,5 @@ sudo semanage fcontext -a -t samba_share_t "/var/www/html(/.*)?"
 
 sudo restorecon -R /var/www/html
 
+sudo setenforce 1         Makes it permanent
+
