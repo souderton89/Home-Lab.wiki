@@ -32,3 +32,15 @@ sudo restorecon -R /var/www/html
 **Makes it permanent**
 sudo setenforce 1        
 
+
+
+
+**next steps add firewall and permission**
+
+
+ls -ld /var/www/html
+
+sudo chown -R Hamed:www-data /var/www/html         1. replace: www-data with name showned above 
+
+sudo chmod -R 775 /var/www/html
+
