@@ -1,6 +1,12 @@
+Try 
 dnf install samba
 
 
+[www_html]
+path = /var/www/html
+browseable = yes
+read only = no
+valid users = Hamed                  **_________****# Or remove current line and add guest = yes****_________**
 
 
 
@@ -22,5 +28,7 @@ sudo semanage fcontext -a -t samba_share_t "/var/www/html(/.*)?"
 
 sudo restorecon -R /var/www/html
 
-sudo setenforce 1         **Makes it permanent**
+
+**Makes it permanent**
+sudo setenforce 1        
 
