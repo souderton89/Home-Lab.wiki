@@ -46,3 +46,8 @@ sudo chown -R Hamed:www-data /var/www/html         1. replace: www-data with nam
 
 sudo chmod -R 775 /var/www/html
 
+**if needed firewall**
+
+
+`sudo firewall-cmd --add-service=samba --permanent`
+`sudo firewall-cmd --reload`
