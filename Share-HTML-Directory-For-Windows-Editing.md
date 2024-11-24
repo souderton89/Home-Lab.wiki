@@ -6,7 +6,7 @@ dnf install samba
 path = /var/www/html
 browseable = yes
 read only = no
-valid users = Hamed                  **_________**** Or remove current line and add guest = yes****_________**
+valid users = Hamed                   Or remove current line and add guest = yes
 
 
 
