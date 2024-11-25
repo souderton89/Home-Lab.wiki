@@ -54,3 +54,7 @@ sudo chmod -R 775 /var/www/html
 
 `sudo firewall-cmd --add-service=samba --permanent`
 `sudo firewall-cmd --reload`
+
+
+
+![image](https://github.com/user-attachments/assets/1a787e2e-8327-4fb7-aaec-c627a9a7b953)
