@@ -12,7 +12,10 @@ valid users = Hamed                   Or remove current line and add guest = yes
 ## if need add Hamed to the group### 
 
 
+### ### ### Very important 
+ This gives apache root of all file create in Linux and Windows 
 
+````sudo chmod g+s /var/www/html````
 
 
 
