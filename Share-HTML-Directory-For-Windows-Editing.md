@@ -9,7 +9,7 @@ read only = no
 valid users = Hamed                   Or remove current line and add guest = yes
 
 
-
+## if need add Hamed to the group### 
 
 
 
