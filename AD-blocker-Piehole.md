@@ -19,3 +19,4 @@ SELINUX=enforcing
 
 to SELINUX=permissive
 
+and reboot
