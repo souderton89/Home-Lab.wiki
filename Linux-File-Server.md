@@ -60,6 +60,7 @@ sudo nano /etc/rc.d/rc.local
 
 
 
+![image](https://github.com/user-attachments/assets/6339fa4c-3250-4c2d-a481-d5ed09d14b6d)
 
 
 
