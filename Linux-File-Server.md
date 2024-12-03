@@ -18,3 +18,5 @@ sudo mkdir -p /srv/samba/share
 sudo chown root:root /srv/samba/share
 sudo chmod 2775 /srv/samba/share
 
+![image](https://github.com/user-attachments/assets/1bd4af3b-bde4-4adc-bca5-bcf99819702f)
+
