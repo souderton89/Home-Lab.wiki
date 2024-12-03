@@ -54,7 +54,8 @@ nano /usr/local/bin/sync_windows_to_rocky.sh
 sudo chmod +x /usr/local/bin/sync_windows_to_rocky.sh
 
 
-
+**remove the # on** chmod +x /etc/rc.d/rc.local
+sudo nano /etc/rc.d/rc.local
 
 
 
