@@ -20,3 +20,28 @@ sudo chmod 2775 /srv/samba/share
 
 ![image](https://github.com/user-attachments/assets/1bd4af3b-bde4-4adc-bca5-bcf99819702f)
 
+
+**commands add user to the samba **
+sudo smbpasswd -a your_user
+
+
+**enables samba **
+sudo systemctl enable --now smb nmb
+
+
+
+**opens firewall** 
+sudo firewall-cmd --add-service=samba --permanent
+sudo firewall-cmd --reload
+
+install mount
+sudo dnf install cifs-utils -y
+
+**make directory**
+sudo mkdir /mnt/windows_share
+
+**link **
+sudo mount -t cifs //windows_server_ip/share_name /mnt/windows_share -o username=your_windows_user,password=your_password
+
+
+
