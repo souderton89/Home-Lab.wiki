@@ -40,8 +40,10 @@ sudo dnf install cifs-utils -y
 **make directory**
 sudo mkdir /mnt/windows_share
 
-**link **
-sudo mount -t cifs //windows_server_ip/share_name /mnt/windows_share -o username=your_windows_user,password=your_password
+**link ** in ## ### nano /etc/fstab
+//windows_server_ip/share_name /mnt/windows_share cifs username=your_windows_user,password=your_password 0 0
 
 
 
+
+![image](https://github.com/user-attachments/assets/23d24fae-7c02-4b9b-8ea2-d8ecc42fdbf6)
