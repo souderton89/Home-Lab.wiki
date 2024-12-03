@@ -49,3 +49,16 @@ sudo mkdir /mnt/windows_share
 nano /usr/local/bin/sync_windows_to_rocky.sh
 
 ![image](https://github.com/user-attachments/assets/23d24fae-7c02-4b9b-8ea2-d8ecc42fdbf6)
+
+**changing permissions**
+sudo chmod +x /usr/local/bin/sync_windows_to_rocky.sh
+
+
+
+
+
+
+
+
+
+
