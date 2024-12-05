@@ -117,5 +117,14 @@ HOST
 client is 400   server is bad 500 300 redirect 200 is ok 
 
 
+in request there is condent only see in post 
 
+![image](https://github.com/user-attachments/assets/1d223e09-14f9-4a8b-8fc8-fe1b5f57fffe)
+use both
 
+![image](https://github.com/user-attachments/assets/4eaa2a73-28b0-4106-9930-844f7902c9f1)
+![image](https://github.com/user-attachments/assets/8148765c-28a5-4ac2-a853-37de6b83e5cb)
+
+secure key 
+
+![image](https://github.com/user-attachments/assets/37dd722c-0aae-411c-b6a0-85c0d09d6a60)
