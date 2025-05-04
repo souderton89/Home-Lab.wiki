@@ -8,4 +8,6 @@ sudo dnf install cifs-utils
 
 
 ##Tell SELinux to allow Apache to read from mounted network
+![image](https://github.com/user-attachments/assets/0afe20a1-a732-43ef-ab22-232acbdc8391)
+
 setsebool -P httpd_use_cifs on
