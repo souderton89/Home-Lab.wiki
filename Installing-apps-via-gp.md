@@ -2,6 +2,7 @@
 Name.bat 
 and in file write this 
 ## @echo off
+@echo off
 REM Install Npcap silently
 \\C-FS.Cyber.local\APPS\npcap-1.79.exe /S
 
