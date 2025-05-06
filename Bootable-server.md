@@ -9,3 +9,7 @@ https://www.poweriso.com/download.php downloads 64 bit
 
 ##Once windows 10 is downloaded open it with  
 Power ISO go to source and search boot.wim save on desktop
+##Once windows 10 is downloaded
+open it with Power ISO go to source and search install.wim save on desktop
+once save rename to win10_Boot.ISO
+and Win_install.ISO
