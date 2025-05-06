@@ -15,4 +15,11 @@ once save rename to win10_Boot.ISO
 and Win11_install.ISO 
 ![image](https://github.com/user-attachments/assets/09ead6b9-8b9a-4ff4-ac68-994e6efda3f8)
 
-USE POWER ISO to mount Win 10 ad a DVD drive 
+USE POWER ISO to mount Win 10 ad a DVD drive.
+## once mounted go Windows deployment services 
+right click and add boot images and select dvd 
+![image](https://github.com/user-attachments/assets/3fd0fc01-4bae-41f7-a516-5461cd8fc08b)
+than right click 
+![image](https://github.com/user-attachments/assets/641a264a-09dd-4127-8a3b-c8a648889c28)
+
+
