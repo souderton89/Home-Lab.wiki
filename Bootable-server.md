@@ -22,4 +22,6 @@ right click and add boot images and select dvd
 than right click 
 ![image](https://github.com/user-attachments/assets/641a264a-09dd-4127-8a3b-c8a648889c28)
 
+![image](https://github.com/user-attachments/assets/a2233a4d-92dc-4013-b45a-4ef7b400d60e)
+![image](https://github.com/user-attachments/assets/01dd323f-8c9a-41b0-88c0-47841430fbe0)
 
