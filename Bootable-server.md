@@ -12,4 +12,5 @@ Power ISO go to source and search boot.wim save on desktop
 ##Once windows 10 is downloaded
 open it with Power ISO go to source and search install.wim save on desktop
 once save rename to win10_Boot.ISO
-and Win_install.ISO
+and Win11_install.ISO
+USE POWER ISO to mount Win 10 ad a DVD drive 
