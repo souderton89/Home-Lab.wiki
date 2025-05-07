@@ -44,3 +44,7 @@ Make sure you also add W10 amd 68
 ![image](https://github.com/user-attachments/assets/adfb0140-a2a0-4f2e-93f0-e8073d1cd630)
 
 ![image](https://github.com/user-attachments/assets/d3cdce77-3e2d-432d-989a-8300988e772c)
+
+
+
+![image](https://github.com/user-attachments/assets/d83720fb-5210-490f-8bc1-d454457667f5)
