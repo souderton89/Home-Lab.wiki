@@ -14,8 +14,8 @@ the source https://www.microsoft.com/en-us/evalcenter/download-windows-11-enterp
 
 https://www.poweriso.com/download.php downloads 64 bit
 
-##Once windows 10 is downloaded open it with  
-Power ISO go to source and search boot.wim save on desktop
+##Once windows 10 is downloaded mount it with  
+Power ISO it will show mount to drive like the picture 
 ##Once windows 10 is downloaded
 open it with Power ISO go to source and search install.wim save on desktop
 once save rename to win10_Boot.ISO
