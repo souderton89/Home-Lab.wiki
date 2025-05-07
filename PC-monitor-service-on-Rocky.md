@@ -40,7 +40,7 @@ LimitNOFILE=65535
 [Install]
 WantedBy=multi-user.target
 
-#enable the servcie 
+# enable the servcie 
 
 sudo systemctl daemon-reexec
 sudo systemctl daemon-reload
