@@ -17,9 +17,9 @@ the source https://www.microsoft.com/en-us/evalcenter/download-windows-11-enterp
 
 https://www.poweriso.com/download.php downloads 64 bit
 
-##Once windows 10 is downloaded mount it with  
+## Once windows 10 is downloaded mount it with  
 Power ISO it will show mount to drive like the picture right click on iso 
-extrat the boot from win 10 and extract install from win 11
+extrat the boot from win 10 and extract install from win 11 separately 
 ![image](https://github.com/user-attachments/assets/09ead6b9-8b9a-4ff4-ac68-994e6efda3f8)
 
 USE POWER ISO to mount Win 10 ad a DVD drive.
