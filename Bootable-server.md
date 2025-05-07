@@ -1,6 +1,7 @@
 ## TO download go to web site than develope4r tools or F12 
 ![image](https://github.com/user-attachments/assets/d1e50bb0-acd4-4e01-bb65-2a7a519667f7)
 Make sure it user agent uncheck and BB10 
+![image](https://github.com/user-attachments/assets/8b9d876f-c4cc-432c-955c-4574e6e7581e)
 
 Go to windows winddows 10 ISO https://www.microsoft.com/en-us/software-download/windows10 select 64 BIT
 # Also download win 11
