@@ -11,3 +11,5 @@ sudo wget https://artifacts.opensearch.org/releases/bundle/opensearch/2.13.0/ope
 sudo tar -xzf opensearch-2.13.0-linux-x64.tar.gz
 sudo mv opensearch-2.13.0 opensearch
 sudo chown -R opensearch:opensearch /opt/opensearch
+
+
