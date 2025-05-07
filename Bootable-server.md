@@ -33,3 +33,11 @@ https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/
 ## Can Copy from virtio .cat .inf and .sys
 ![image](https://github.com/user-attachments/assets/87b17cee-2638-4444-9980-6871cf77cbf3)
 
+## Run this in CMD admin 
+
+mkdir C:\mount
+dism /Mount-Wim /WimFile:"C:\PXE\boot.wim" /index:1 /MountDir:C:\mount
+dism /Image:C:\mount /Add-Driver /Driver:"C:\drivers\virtio\net" /Recurse
+dism /Unmount-Wim /MountDir:C:\mount /Commit
+![image](https://github.com/user-attachments/assets/fbb1c9a9-c3d2-4e1d-9204-ffc7dfa1dbd3)
+
