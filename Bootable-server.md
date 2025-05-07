@@ -28,6 +28,7 @@ than right click
 
 https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/
 ## addrive the drivers /nic from virtio it needs to be mounted
+Make sure you also add W10 amd 68 
 
 ![image](https://github.com/user-attachments/assets/1b483adb-938c-496a-99a4-7fd3568e8487)
 
