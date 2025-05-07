@@ -34,3 +34,4 @@ https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/
 ![image](https://github.com/user-attachments/assets/87b17cee-2638-4444-9980-6871cf77cbf3)
 
 ## Right click on boot image and add package.
+![image](https://github.com/user-attachments/assets/c5e08ff1-0b66-456a-a4f0-fb7d854bf261)
