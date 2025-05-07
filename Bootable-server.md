@@ -1,5 +1,5 @@
 ##Go to Duckduckgo.com seacrch Microsoft evaluation center
-Go to windows winddows 10 ISO https://go.microsoft.com/fwlink/p/?linkid=2195587&clcid=0x409&culture=en-us&country=us select 64 BIT
+Go to windows winddows 10 ISO https://www.microsoft.com/en-us/software-download/windows10 select 64 BIT
 # Also download win 11
 
 https://software.download.prss.microsoft.com/dbazure/Win11_24H2_English_x64.iso?t=d70c40c7-061e-42f5-acde-88c9008fd29c&P1=1746674568&P2=601&P3=2&P4=bbjN8y4UDd7dk%2bXIS5lUCVj97ps0%2fceuznWJVU8IvvvTxsTBCDEVg23xXEkxj2oIOd1xdFO0%2fAy7sbEv7CNcF2PF8QQWbJ9rgRvPMrHr4aNfqbxLknOprhFFQkfDXSGLJcHrakeaa%2fSI2UAJUDJ0Jh4VH3ZCdIiyNPS1iLm1X%2f7L7nmI%2b2XpCcPvPW3UZKrSAlwqnxokcNu1IciXS91bcdO9woAeFH09EAhIiFFaab9fZOL%2flBNw%2fbzW%2fkLKLVqxG8vNOs5FR2rfMbLR9CG2ng6Zt4dIONU3FQmoucUfQwZpmFSv3Qnp3dK70whi192M3DaRfpfOJlMyAe4Q6%2buxgQ%3d%3d
