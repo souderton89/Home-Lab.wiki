@@ -27,11 +27,10 @@ than right click
 ![image](https://github.com/user-attachments/assets/cb1a824e-334e-4b34-bd1e-60af05f2219f)
 
 https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/
+## addrive the drivers /nic from virtio it needs to be mounted
 
-##Create these directory with the following file from virtio 
-![image](https://github.com/user-attachments/assets/a26c29dd-e83a-4800-a83f-1f3c9ec7e756)
-## Can Copy from virtio .cat .inf and .sys
-![image](https://github.com/user-attachments/assets/87b17cee-2638-4444-9980-6871cf77cbf3)
+![image](https://github.com/user-attachments/assets/1b483adb-938c-496a-99a4-7fd3568e8487)
+
 
 ## Right click on boot image and add package.
 ![image](https://github.com/user-attachments/assets/adfb0140-a2a0-4f2e-93f0-e8073d1cd630)
