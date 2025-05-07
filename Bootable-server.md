@@ -34,7 +34,6 @@ https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/
 ![image](https://github.com/user-attachments/assets/87b17cee-2638-4444-9980-6871cf77cbf3)
 
 ## Run this in CMD admin 
-
 mkdir C:\mount
 dism /Mount-Wim /WimFile:"C:\PXE\boot.wim" /index:1 /MountDir:C:\mount
 dism /Image:C:\mount /Add-Driver /Driver:"C:\drivers\virtio\net" /Recurse
