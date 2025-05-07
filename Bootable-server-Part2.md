@@ -6,3 +6,4 @@ DISM /Mount-Wim /WimFile:"P:\Hamed-Linux\Application\WIM\Windows_installs\Window
 ## Make folders and Coppy exe to mount. 
 mkdir "C:\mount\ProgramData\Installers"
 copy "P:\Hamed-Linux\Application\googlechromestandaloneenterprise64.msi" "C:\mount\ProgramData\Installers\"
+![image](https://github.com/user-attachments/assets/258cbf34-1d36-4c63-91a3-6ef9634b6bfa)
