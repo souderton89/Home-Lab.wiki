@@ -27,3 +27,6 @@ than right click
 ![image](https://github.com/user-attachments/assets/cb1a824e-334e-4b34-bd1e-60af05f2219f)
 
 https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/
+
+##Create these directory with the following file from virtio 
+![image](https://github.com/user-attachments/assets/a26c29dd-e83a-4800-a83f-1f3c9ec7e756)
