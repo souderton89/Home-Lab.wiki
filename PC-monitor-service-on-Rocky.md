@@ -45,3 +45,23 @@ WantedBy=multi-user.target
 sudo systemctl daemon-reexec
 sudo systemctl daemon-reload
 sudo systemctl enable --now opensearch
+
+
+## Install dashboardss
+cd /opt
+sudo wget https://artifacts.opensearch.org/releases/bundle/opensearch-dashboards/2.13.0/opensearch-dashboards-2.13.0-linux-x64.tar.gz
+sudo tar -xzf opensearch-dashboards-2.13.0-linux-x64.tar.gz
+sudo mv opensearch-dashboards-2.13.0 opensearch-dashboards
+sudo chown -R opensearch:opensearch /opt/opensearch-dashboards
+
+## Edit file
+sudo nano /opt/opensearch-dashboards/config/opensearch_dashboards.yml
+#
+server.host: "0.0.0.0"
+opensearch.hosts: ["https://localhost:9200"]
+opensearch.username: "admin"
+opensearch.password: "admin"
+opensearch.ssl.verificationMode: none
+
+
+![image](https://github.com/user-attachments/assets/cbdfa366-e5aa-40e2-9008-6ebf62c973ca)
