@@ -13,3 +13,6 @@ copy "P:\Hamed-Linux\Application\googlechromestandaloneenterprise64.msi" "C:\mou
 
 mkdir "C:\mount\Windows\Setup\Scripts"
 notepad "C:\mount\Windows\Setup\Scripts\SetupComplete.cmd"
+
+## Unmount the .wim
+DISM /Unmount-Wim /MountDir:"C:\mount" /Commit
