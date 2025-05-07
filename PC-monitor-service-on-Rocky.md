@@ -12,4 +12,15 @@ sudo tar -xzf opensearch-2.13.0-linux-x64.tar.gz
 sudo mv opensearch-2.13.0 opensearch
 sudo chown -R opensearch:opensearch /opt/opensearch
 
+## this to the opensearch.yml
+sudo nano /opt/opensearch/config/opensearch.yml
+cluster.name: opensearch-cluster
+node.name: node-1
+network.host: 0.0.0.0
+discovery.seed_hosts: ["127.0.0.1"]
+cluster.initial_master_nodes: ["node-1"]
+
+plugins.security.disabled: false
+
+
 
