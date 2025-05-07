@@ -22,5 +22,22 @@ cluster.initial_master_nodes: ["node-1"]
 
 plugins.security.disabled: false
 
+# create a system service
+sudo nano /etc/systemd/system/opensearch.service
+
+[Unit]
+Description=OpenSearch
+After=network.target
+
+[Service]
+Type=simple
+User=opensearch
+Group=opensearch
+ExecStart=/opt/opensearch/bin/opensearch
+Restart=on-failure
+LimitNOFILE=65535
+
+[Install]
+WantedBy=multi-user.target
 
 
