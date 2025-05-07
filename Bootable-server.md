@@ -30,3 +30,6 @@ https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/
 
 ##Create these directory with the following file from virtio 
 ![image](https://github.com/user-attachments/assets/a26c29dd-e83a-4800-a83f-1f3c9ec7e756)
+## Can Copy from virtio .cat .inf and .sys
+![image](https://github.com/user-attachments/assets/87b17cee-2638-4444-9980-6871cf77cbf3)
+
