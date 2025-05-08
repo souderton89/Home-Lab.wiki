@@ -87,4 +87,17 @@ server.host: "0.0.0.0"
 
 ![image](https://github.com/user-attachments/assets/b069fc70-7800-40f3-b07d-b50118b41b68)
 
+#
+✅ 2. Check memory (OpenSearch needs 1–2 GB minimum)
+
+sudo sysctl -w vm.max_map_count=262144
+#
+echo "vm.max_map_count=262144" | sudo tee -a /etc/sysctl.conf
+sudo sysctl -p
+
+
+
+
+
+
 
