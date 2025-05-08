@@ -5,6 +5,10 @@ sudo dnf install tar -y
 #
 sudo dnf install openldap-clients -y
 
+## firewall
+![image](https://github.com/user-attachments/assets/4e7452b5-ac76-4307-a64c-a396e470e5fb)
+
+
 ## adduser 
 sudo useradd -m -s /bin/bash opensearch
 
