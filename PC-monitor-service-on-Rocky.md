@@ -1,6 +1,9 @@
 ## Install 
 sudo dnf install java-11-openjdk-devel wget unzip -y
+#
 sudo dnf install tar -y
+#
+sudo dnf install openldap-clients -y
 
 ## adduser 
 sudo useradd -m -s /bin/bash opensearch
