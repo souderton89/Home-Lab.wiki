@@ -57,14 +57,23 @@ sudo chown -R opensearch:opensearch /opt/opensearch-dashboards
 ## Edit file
 sudo nano /opt/opensearch-dashboards/config/opensearch_dashboards.yml
 #
-server.host: "0.0.0.0"
-opensearch.hosts: ["https://localhost:9200"]
-opensearch.username: "admin"
-opensearch.password: "admin"
+opensearch.hosts: [https://10.100.0.25:9200]
 opensearch.ssl.verificationMode: none
+opensearch.username: kibanaserver
+opensearch.password: kibanaserver
+opensearch.requestHeadersWhitelist: [authorization, securitytenant]
+
+opensearch_security.multitenancy.enabled: true
+opensearch_security.multitenancy.tenants.preferred: [Private, Global]
+opensearch_security.readonly_mode.roles: [kibana_read_only]
+# Use this setting if you are running opensearch-dashboards without https
+opensearch_security.cookie.secure: false
 
 
-![image](https://github.com/user-attachments/assets/cbdfa366-e5aa-40e2-9008-6ebf62c973ca)
+
+server.host: "0.0.0.0"
+
+
 
 ![image](https://github.com/user-attachments/assets/365b5442-1d33-4482-b2dd-1700094c8b74)
 
