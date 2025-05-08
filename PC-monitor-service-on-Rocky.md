@@ -73,6 +73,7 @@ opensearch_security.multitenancy.enabled: true
 opensearch_security.multitenancy.tenants.preferred: [Private, Global]
 #
 opensearch_security.readonly_mode.roles: [kibana_read_only]
+
 #Use this setting if you are running opensearch-dashboards without https
 opensearch_security.cookie.secure: false
 
@@ -83,4 +84,7 @@ server.host: "0.0.0.0"
 
 
 ![image](https://github.com/user-attachments/assets/365b5442-1d33-4482-b2dd-1700094c8b74)
+
+![image](https://github.com/user-attachments/assets/b069fc70-7800-40f3-b07d-b50118b41b68)
+
 
