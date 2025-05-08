@@ -65,3 +65,6 @@ opensearch.ssl.verificationMode: none
 
 
 ![image](https://github.com/user-attachments/assets/cbdfa366-e5aa-40e2-9008-6ebf62c973ca)
+
+![image](https://github.com/user-attachments/assets/365b5442-1d33-4482-b2dd-1700094c8b74)
+
