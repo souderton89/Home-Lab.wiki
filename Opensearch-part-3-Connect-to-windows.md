@@ -1,0 +1,37 @@
+![image](https://github.com/user-attachments/assets/98954d60-07f1-4a27-843d-802657800ec5)
+config:
+  dynamic:
+    authc:
+      internal_auth:
+        order: 0
+        description: "HTTP basic authentication using the internal user database"
+        http_enabled: true
+        transport_enabled: true
+        http_authenticator:
+          type: basic
+          challenge: false
+        authentication_backend:
+          type: internal
+
+      ldap_auth:
+        order: 1
+        description: "Active Directory Login"
+        http_enabled: true
+        transport_enabled: true
+        http_authenticator:
+          type: basic
+          challenge: true
+        authentication_backend:
+          type: ldap
+          config:
+            enable_ssl: true
+            enable_start_tls: false
+            enable_ssl_client_auth: false
+            verify_hostnames: true
+            hosts:
+              - "10.100.0.10:636"
+            bind_dn: "CN=hamed,CN=Users,DC=Hamed,DC=local"
+            password: "XXXXXXXXXXXXXX"
+            userbase: "DC=Hamed,DC=local"
+            usersearch: "(sAMAccountName={0})"
+            username_attribute: "cn"
