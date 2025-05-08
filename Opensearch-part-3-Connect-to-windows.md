@@ -35,3 +35,15 @@ config:
             userbase: "DC=Hamed,DC=local"
             usersearch: "(sAMAccountName={0})"
             username_attribute: "cn"
+
+
+## RUN THIS
+
+cd /opt/opensearch
+bash plugins/opensearch-security/tools/securityadmin.sh \
+  -cd config/opensearch-security/ \
+  -cacert config/certs/cacert.pem \
+  -cert config/certs/admin.crt \
+  -key config/certs/admin-key.pem \
+  -icl -nhnv
+
