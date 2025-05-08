@@ -96,8 +96,6 @@ echo "vm.max_map_count=262144" | sudo tee -a /etc/sysctl.conf
 sudo sysctl -p
 
 
-
-
-
-
+## Go here for step 2
+https://github.com/souderton89/Home-Lab/wiki/SSL-OpenSearch-monitor
 
