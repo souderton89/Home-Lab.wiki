@@ -58,9 +58,13 @@ sudo chown -R opensearch:opensearch /opt/opensearch-dashboards
 sudo nano /opt/opensearch-dashboards/config/opensearch_dashboards.yml
 #
 opensearch.hosts: [https://10.100.0.25:9200]
+#
 opensearch.ssl.verificationMode: none
+
+#
 opensearch.username: kibanaserver
 opensearch.password: kibanaserver
+#
 opensearch.requestHeadersWhitelist: [authorization, securitytenant]
 
 opensearch_security.multitenancy.enabled: true
