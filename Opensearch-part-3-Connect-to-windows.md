@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/98954d60-07f1-4a27-843d-802657800ec5)
-"config:
+config:
   dynamic:
     authc:
       internal_auth:
@@ -11,7 +11,7 @@
           type: basic
           challenge: false
         authentication_backend:
-          type: internal "
+          type: internal 
 
       ldap_auth:
         order: 1
