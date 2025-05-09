@@ -48,3 +48,6 @@ bash plugins/opensearch-security/tools/securityadmin.sh \
   -icl -nhnv
 
 ![image](https://github.com/user-attachments/assets/7fb9ecd7-24fa-40cc-be48-ad590b1c3073)
+
+![image](https://github.com/user-attachments/assets/978d0691-0203-48e0-a5ed-e4ac902e0bb7)
+
