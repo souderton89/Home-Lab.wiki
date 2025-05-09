@@ -47,3 +47,4 @@ bash plugins/opensearch-security/tools/securityadmin.sh \
   -key config/certs/admin-key.pem \
   -icl -nhnv
 
+![image](https://github.com/user-attachments/assets/7fb9ecd7-24fa-40cc-be48-ad590b1c3073)
